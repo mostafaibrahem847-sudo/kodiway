@@ -1,0 +1,302 @@
+.wrap {
+  position: sticky;
+  top: 0;
+  z-index: 0;
+  height: 100svh;
+  padding: 8px 8px 0;
+}
+
+.frame {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--r-panel);
+  background: var(--navy-deep);
+  isolation: isolate;
+}
+
+/* Photographic poster -------------------------------------------------- */
+.poster {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(120% 90% at 76% 18%, #1C5C9E 0%, rgba(28, 92, 158, 0) 62%),
+    radial-gradient(90% 70% at 18% 82%, #8A6F3A 0%, rgba(138, 111, 58, 0) 60%),
+    linear-gradient(165deg, #04264F 0%, #0A3A70 48%, #011A3A 100%);
+}
+
+.posterImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 58%;
+  animation: settle 2.4s var(--ease-out) both;
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(120% 80% at 50% 30%, rgba(2, 12, 30, 0) 30%, rgba(1, 10, 28, 0.55) 100%),
+    linear-gradient(
+      to bottom,
+      rgba(1, 13, 34, 0.66) 0%,
+      rgba(1, 13, 34, 0.18) 38%,
+      rgba(1, 13, 34, 0.42) 72%,
+      rgba(1, 13, 34, 0.8) 100%
+    );
+}
+
+/* Vertical ledger label ----------------------------------------------- */
+.sideNote {
+  position: absolute;
+  inset-inline-start: 26px;
+  top: 50%;
+  z-index: 2;
+  transform: translateY(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(243, 239, 227, 0.55);
+  display: none;
+}
+
+/* Content ------------------------------------------------------------- */
+.inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 120px 20px 108px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sand);
+}
+
+.kickerDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 4px rgba(217, 180, 92, 0.14);
+}
+
+.title {
+  max-width: 15ch;
+  font-family: var(--font-serif);
+  font-size: clamp(2.35rem, 9.5vw, 3.25rem);
+  font-weight: 300;
+  font-variation-settings: "SOFT" 40, "WONK" 1, "opsz" 60;
+  line-height: 1.03;
+  letter-spacing: -0.028em;
+  color: var(--white);
+  text-wrap: pretty;
+}
+
+.titleLine {
+  display: block;
+  overflow: hidden;
+  padding-block-end: 0.08em;
+  margin-block-end: -0.08em;
+}
+
+.titleLine > span {
+  display: block;
+}
+
+.titleLine [data-hero-line] {
+  transform: translateY(110%);
+}
+
+.title strong {
+  display: block;
+  font-weight: 500;
+  font-variation-settings: "SOFT" 60, "WONK" 1, "opsz" 60;
+}
+
+.sub {
+  max-width: 44ch;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: rgba(243, 239, 227, 0.82);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+
+/* Bottom bar ---------------------------------------------------------- */
+.bottom {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px 20px;
+}
+
+.scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--cream);
+  text-transform: uppercase;
+}
+
+.scrollIcon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  transition: background var(--dur) var(--ease-soft), color var(--dur) var(--ease-soft),
+    border-color var(--dur);
+  animation: drift 2.8s ease-in-out infinite;
+}
+
+.scroll:hover .scrollIcon {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy-deep);
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+.cornerLink {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(243, 239, 227, 0.7);
+  transition: color var(--dur);
+}
+
+.cornerLink:hover {
+  color: var(--gold);
+}
+
+/* Tablet + desktop ---------------------------------------------------- */
+@media (min-width: 768px) {
+  .wrap {
+    padding: 8px;
+  }
+
+  .sideNote {
+    display: block;
+  }
+
+  .inner {
+    justify-content: center;
+    align-items: center;
+    padding: 140px 32px 120px;
+    text-align: center;
+  }
+
+  .kicker {
+    font-size: 0.6875rem;
+  }
+
+  .title {
+    max-width: 19ch;
+    font-size: clamp(3rem, 6vw, 4.5rem);
+    line-height: 1.01;
+  }
+
+  .title strong {
+    display: inline;
+    font-weight: 500;
+  }
+
+  .sub {
+    font-size: 1.0625rem;
+  }
+
+  .actions {
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .bottom {
+    inset: auto 26px 22px 26px;
+    padding: 0;
+  }
+
+  .cornerLink {
+    display: inline-flex;
+  }
+}
+
+@media (min-width: 1100px) {
+  .title {
+    max-width: 22ch;
+    font-size: clamp(3.4rem, 5.1vw, 4.65rem);
+  }
+
+  .inner {
+    padding-bottom: 96px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .posterImg,
+  .kicker,
+  .title,
+  .sub,
+  .actions,
+  .bottom {
+    animation: none;
+  }
+
+  .scrollIcon {
+    animation: none;
+  }
+}

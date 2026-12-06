@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "title": "Kodiaway — 再生型供应网络",
+    "description": "Kodiaway 将种植者、合作社与买家连接为一条可问责的链条：田间实践数据、经核验的成果，以及产地公平的回报。",
+    "keywords": [
+      "再生农业",
+      "供应链可追溯",
+      "范围三",
+      "碳移除",
+      "可持续采购"
+    ],
+    "ogTitle": "Kodiaway — 再生型供应网络",
+    "ogDescription": "田间证据、经核验的成果与产地公平的回报。以更安静的方式，构建一条回馈多于索取的供应链。"
+  },
+  "a11y": {
+    "skip": "跳到正文",
+    "primaryNav": "主导航",
+    "mobileNav": "移动端导航",
+    "announcements": "最新公告",
+    "testimonials": "合作伙伴评价，可滚动",
+    "prevTestimonial": "上一条评价",
+    "nextTestimonial": "下一条评价",
+    "networkMap": "展示 Kodiaway 在美洲、非洲、亚洲和澳大利亚采购区域的抽象地图",
+    "hubMap": "标有鹿特丹枢纽位置的抽象地图",
+    "globe": "显示 Kodiaway 田间站点的线框地球",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "home": "Kodiaway — 首页",
+    "linkedin": "Kodiaway 的 LinkedIn",
+    "instagram": "Kodiaway 的 Instagram",
+    "x": "Kodiaway 的 X",
+    "youtube": "Kodiaway 的 YouTube",
+    "changeLanguage": "切换语言",
+    "languageMenu": "选择语言"
+  },
+  "common": {
+    "getInTouch": "联系我们",
+    "contact": "联系",
+    "season": "2026 季 · 正在开放报名"
+  },
+  "nav": {
+    "items": [
+      {
+        "label": "面向种植者",
+        "children": [
+          { "label": "项目", "note": "合同、土壤与季节性支持" },
+          { "label": "付款如何运作", "note": "在收获窗口内完成结算" },
+          { "label": "田间证据", "note": "每块田、每季一份记录" }
+        ]
+      },
+      {
+        "label": "面向买家",
+        "children": [
+          { "label": "采购项目", "note": "有据可查的范围三" },
+          { "label": "报告资料包", "note": "CSRD、SBTi 与 GHG Protocol 条目" },
+          { "label": "规模与区域", "note": "九个区域，一本总账" }
+        ]
+      },
+      { "label": "面向合作伙伴" },
+      { "label": "我们的服务" },
+      { "label": "关于我们" },
+      { "label": "田间笔记" }
+    ]
+  },
+  "ticker": {
+    "label": "最新公告",
+    "items": [
+      "田间笔记 01 — 2026 影响总账已上线",
+      "Kodiaway 加入开放土壤登记处",
+      "现已在九个区域开展采购",
+      "自 2023 年以来已向种植者返还 4800 万美元"
+    ]
+  },
+  "hero": {
+    "sideNote": "田间总账 — 2026 季",
+    "kicker": "在田间计量的再生型采购",
+    "titleLead": "让供应网络",
+    "titleStrong": "回馈土地",
+    "sub": "田间证据、经核验的成果与产地公平的回报 —— 一条从土壤到货架的可问责链条。",
+    "growerCta": "我是种植者",
+    "buyerCta": "我是买家",
+    "scroll": "滚动浏览",
+    "impactLink": "查看 2026 影响"
+  },
+  "benefits": {
+    "blocks": [
+      {
+        "id": "growers",
+        "eyebrow": "种植者与土地守护者",
+        "titleLead": "为以下对象带来的优势：",
+        "titleStrong": "种植者与牧场主",
+        "intro": "每次对话都从一个问题开始：下一季，这座农场会更好吗？如果答案不明确，这个项目就不会启动。",
+        "items": [
+          {
+            "title": "合同价值，而非猜测",
+            "body": "定价反映你转型的真实成本，并在每季与你一同复盘。"
+          },
+          {
+            "title": "季内付款",
+            "body": "在下一个播种窗口前完成结算，每一笔扣减都清楚记在总账里。"
+          },
+          {
+            "title": "你所在区域的农艺师",
+            "body": "本地支持，帮助你安排实践顺序、采集土壤样本，并记录真正发生的变化。"
+          },
+          {
+            "title": "一条路径，而非一次跳跃",
+            "body": "从一块田或一项实践开始。只有当数字对你合理时才扩大。"
+          }
+        ],
+        "imageAlt": "双手捧着深色土壤与幼小的覆盖作物苗",
+        "cardLink": "了解种植者项目",
+        "caption": "再生，见于实践"
+      },
+      {
+        "id": "buyers",
+        "eyebrow": "买家与品牌",
+        "titleLead": "为以下对象带来的优势：",
+        "titleStrong": "买家与品牌",
+        "intro": "采购团队不需要又一块仪表盘。他们需要经得起审计的证据，以及一个能在年报中站得住脚的数字。",
+        "items": [
+          {
+            "title": "默认即可审计",
+            "body": "证据包直接对应 CSRD、SBTi 与 GHG Protocol 的报告条目。"
+          },
+          {
+            "title": "贴合你的日历",
+            "body": "里程碑围绕你的采购周期与披露截止日安排，而不是我们的。"
+          },
+          {
+            "title": "看得见的进展",
+            "body": "每批货物背后，都有公顷、实践与核验成果的实时记录。"
+          },
+          {
+            "title": "可交付的规模",
+            "body": "九个采购区域共 210 万公顷处于积极管理之下。"
+          }
+        ],
+        "imageAlt": "田野、树篱与河流交织的航拍图",
+        "cardLink": "查看买家手册",
+        "caption": "下游的证据"
+      }
+    ]
+  },
+  "impact": {
+    "eyebrow": "自 2023 年以来的影响",
+    "title": "Kodiaway 迄今的影响",
+    "note": "经第三方核验 · 每季度复核",
+    "stats": [
+      { "label": "处于积极管理\n的公顷数" },
+      { "label": "已返还给种植者\n与本地伙伴" },
+      { "label": "封存或避免的\n吨二氧化碳当量" },
+      { "label": "采购\n区域" }
+    ],
+    "foot": "数据涵盖截至 2026 年 9 月的全部在运项目，不含建模或预测结果。",
+    "link": "阅读方法论"
+  },
+  "network": {
+    "eyebrow": "全球连接",
+    "coords": "北纬 51.92° / 东经 4.48° — 枢纽",
+    "titleLine1": "九个区域。",
+    "titleLine2": "一条可问责的链条。",
+    "copy": "Kodiaway 通过本地伙伴运营项目 —— 合作社、农艺师与第一公里集货商 —— 让最贴近土地的人掌握关系与记录。",
+    "link": "成为你所在区域的伙伴",
+    "tableHead": ["区域", "管理面积", "起始"],
+    "tableNote": "数据为 2025/26 季结束时登记的活跃公顷数。",
+    "mapHead": "覆盖范围",
+    "mapLive": "实时总账",
+    "mapFoot": ["9 个区域", "210 万公顷", "3 大洲"],
+    "regions": {
+      "CA": { "name": "加拿大", "hectares": "18 万公顷" },
+      "US": { "name": "美国", "hectares": "61 万公顷" },
+      "MX": { "name": "墨西哥", "hectares": "14 万公顷" },
+      "BR": { "name": "巴西", "hectares": "42 万公顷" },
+      "AR": { "name": "阿根廷", "hectares": "26.5 万公顷" },
+      "KE": { "name": "肯尼亚", "hectares": "9.5 万公顷" },
+      "IN": { "name": "印度", "hectares": "21 万公顷" },
+      "TH": { "name": "泰国", "hectares": "11 万公顷" },
+      "AU": { "name": "澳大利亚", "hectares": "7 万公顷" }
+    }
+  },
+  "globe": {
+    "stageLabel": "田间站点",
+    "readoutIdle": "自动旋转中",
+    "readoutActive": "已定位",
+    "hint": "悬停、聚焦或轻点站点，即可在地球上定位。",
+    "sites": "6 个站点",
+    "hectares": "管理面积",
+    "since": "起始",
+    "reset": "继续旋转",
+    "failed": "交互式地球需要 WebGL。下方的站点卡片仍列出了所有位置。",
+    "hemispheres": { "north": "北", "south": "南", "east": "东", "west": "西" },
+    "cities": [
+      {
+        "slug": "rotterdam",
+        "city": "鹿特丹",
+        "country": "荷兰",
+        "role": "全球枢纽",
+        "focus": "项目设计、买家报告与结算。",
+        "hectares": "总部",
+        "since": "2023"
+      },
+      {
+        "slug": "nairobi",
+        "city": "内罗毕",
+        "country": "肯尼亚",
+        "role": "东非",
+        "focus": "小农集货与本地农艺支持。",
+        "hectares": "9.5 万公顷",
+        "since": "2025"
+      },
+      {
+        "slug": "sao-paulo",
+        "city": "圣保罗",
+        "country": "巴西",
+        "role": "南美",
+        "focus": "大规模再生型大田作物与牧场转型。",
+        "hectares": "42 万公顷",
+        "since": "2023"
+      },
+      {
+        "slug": "winnipeg",
+        "city": "温尼伯",
+        "country": "加拿大",
+        "role": "北美",
+        "focus": "在草原谷物经营中推广覆盖作物。",
+        "hectares": "18 万公顷",
+        "since": "2023"
+      },
+      {
+        "slug": "hyderabad",
+        "city": "海得拉巴",
+        "country": "印度",
+        "role": "南亚",
+        "focus": "由合作社主导记录的棉花与水稻体系。",
+        "hectares": "21 万公顷",
+        "since": "2024"
+      },
+      {
+        "slug": "melbourne",
+        "city": "墨尔本",
+        "country": "澳大利亚",
+        "role": "大洋洲",
+        "focus": "放牧地与土壤碳基线。",
+        "hectares": "7 万公顷",
+        "since": "2025"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "我们的服务",
+    "titleLine1": "工作中不起眼的",
+    "titleLine2": "中间部分。",
+    "copy": "谁都能发布一个目标。我们负责承诺与付款之间的部分：设计、计量、合同，以及让这一切成立的文书。",
+    "link": "看看项目如何运作",
+    "items": [
+      {
+        "title": "项目设计",
+        "body": "实践菜单、额外性逻辑与付款区间，围绕你所在区域的农艺条件构建 —— 而不是从别处照搬的模板。"
+      },
+      {
+        "title": "田间数据与 MRV",
+        "body": "土壤采样、卫星核查，以及一条经得起第三方追问“数字怎么来的”的监管链记录。"
+      },
+      {
+        "title": "合同与付款",
+        "body": "多年期种植者协议、本币结算，以及能触达合作社及其成员的付款通道。"
+      },
+      {
+        "title": "报告与鉴证",
+        "body": "面向买家的证据，对应 CSRD、SBTi 与 GHG Protocol，并在实测、建模与未知之间划清界线。"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "尊贵的伙伴",
+    "titleLine1": "来自一线实践者的",
+    "titleLine2": "记录。",
+    "hint": "拖动或滚动以阅读更多",
+    "items": [
+      {
+        "quote": "我们不再猜测转型值多少钱。Kodiaway 把真实的数字放到桌上，并在我们再次播种前付清。",
+        "name": "玛尔塔·奥利维拉",
+        "role": "第三代种植者",
+        "org": "Vale Verde Farms",
+        "initials": "MO"
+      },
+      {
+        "quote": "这份证据包是我们的审计师第一次无需第二轮追问就接受的。仅此一点，就改变了董事会对范围三的讨论方式。",
+        "name": "丹尼尔·阿切贝",
+        "role": "可持续采购负责人",
+        "org": "Northline Foods",
+        "initials": "DA"
+      },
+      {
+        "quote": "我们的合作社成员对新方案一向谨慎。Kodiaway 从一块田开始，然后是第二块。两个季度后，大多数成员都加入了。",
+        "name": "露丝·卡毛",
+        "role": "项目总监",
+        "org": "Highland Growers Co-op",
+        "initials": "RK"
+      },
+      {
+        "quote": "打动我们的是对“尚不可计量之物”的坦诚。我们宁要一个小而真实的数字，也不要一个庞大而编造的数字。",
+        "name": "托比亚斯·林德奎斯特",
+        "role": "可持续发展负责人",
+        "org": "Fieldmark Partners",
+        "initials": "TL"
+      }
+    ]
+  },
+  "news": {
+    "eyebrow": "田间笔记",
+    "titleLine1": "大声思考",
+    "titleLine2": "转型这项工作。",
+    "all": "全部笔记",
+    "read": "阅读笔记",
+    "items": [
+      {
+        "category": "田间笔记",
+        "date": "2026 年 11 月 12 日",
+        "title": "一份土壤样本能告诉你什么，又不能告诉你什么",
+        "excerpt": "如何在不夸大结论的前提下，读懂土壤碳数据的前三个季度。",
+        "alt": "日出时在田间采集土壤样本"
+      },
+      {
+        "category": "方法",
+        "date": "2026 年 10 月 28 日",
+        "title": "建立一个经得起审视的基线",
+        "excerpt": "我们为何公开反事实假设，以及种植者如何提出质疑。",
+        "alt": "成排的幼苗与测量标桩"
+      },
+      {
+        "category": "项目",
+        "date": "2026 年 10 月 09 日",
+        "title": "九个区域，同一套证据标准",
+        "excerpt": "一个在马托格罗索设计的项目，如何被改编 —— 而非照搬 —— 到裂谷地区。",
+        "alt": "农田间河流三角洲的航拍"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "2026 季 · 报名开放",
+    "titleLead": "从",
+    "titleEm": "一块田开始。",
+    "sub": "没有无休止的试点。我们测绘一块田，为实践变更定价，并在你做出任何承诺前先展示总账。",
+    "primary": "与 Kodiaway 交流",
+    "secondary": "阅读方法论",
+    "ledgerHead": "最初的 40 天",
+    "ledgerTag": "无需承诺",
+    "steps": [
+      { "title": "田块测绘", "note": "边界、轮作历史、土壤分区", "when": "第 0–5 天" },
+      { "title": "基线定价", "note": "实践成本、预期成果、付款区间", "when": "第 6–20 天" },
+      { "title": "合同签署", "note": "多年期条款、本币、首次付款日", "when": "第 21–40 天" }
+    ],
+    "ledgerFoot": "从首次通话到签约田块的典型路径。测绘与基线工作从不向种植者收费。"
+  },
+  "footer": {
+    "newsletterTitle": "田间笔记，",
+    "newsletterTitleEm": "每月一封。",
+    "newsletterCopy": "土壤、采购与转型的经济学 —— 由走在田间的人撰写。",
+    "newsletterLabel": "通讯",
+    "hubTitle": "在哪里找到我们",
+    "hubLive": "中欧时间 09:00–18:00",
+    "hubCity": "鹿特丹",
+    "hubRole": "总部",
+    "address": ["Westblaak 92", "3012 KM Rotterdam", "荷兰"],
+    "statement": "以更安静的方式，构建一条回馈多于索取的供应链。",
+    "columns": [
+      {
+        "id": "growers",
+        "title": "种植者",
+        "links": ["项目", "付款", "田间支持", "种植者条款"]
+      },
+      {
+        "id": "buyers",
+        "title": "买家",
+        "links": ["采购", "报告资料包", "区域", "联系销售"]
+      },
+      {
+        "id": "company",
+        "title": "公司",
+        "links": ["关于我们", "田间笔记", "招聘", "媒体"]
+      }
+    ],
+    "legal": "© 2026 Kodiaway B.V. —— 一个作为前端练习而构建的虚构品牌。",
+    "legalLinks": ["隐私", "条款", "Cookie", "方法", "投诉"],
+    "toTop": "返回顶部",
+    "credit": "鹿特丹 · 内罗毕 · 圣保罗",
+    "design": "设计系统 v1.0"
+  },
+  "newsletter": {
+    "emailLabel": "你的邮箱",
+    "placeholder": "你的邮箱*",
+    "subscribe": "订阅",
+    "consent": "我同意接收 Kodiaway 不定期发送的田间笔记。*",
+    "note": "每月一封邮件。一键退订。我们绝不分享你的地址。",
+    "errorEmail": "请输入有效的邮箱地址。",
+    "errorConsent": "请确认你希望接收这些笔记。",
+    "successTitle": "你已加入名单。",
+    "successBody": "下一封田间笔记将在下月初送达。"
+  },
+  "locale": {
+    "menuTitle": "语言",
+    "current": "当前语言"
+  }
+}

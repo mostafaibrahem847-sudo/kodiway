@@ -1,0 +1,524 @@
+.header {
+  position: fixed;
+  inset-inline: 0;
+  top: var(--ticker-h);
+  z-index: 55;
+  padding-inline: var(--gutter);
+  color: var(--white);
+  transition: top 420ms var(--ease-out), background var(--dur) var(--ease-soft),
+    color var(--dur) var(--ease-soft), box-shadow var(--dur) var(--ease-soft);
+}
+
+.scrolled {
+  top: 0;
+}
+
+.solid {
+  color: var(--ink);
+  background: rgba(249, 246, 238, 0.86);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+  backdrop-filter: blur(16px) saturate(1.15);
+  box-shadow: 0 1px 0 var(--line);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-5);
+  height: var(--nav-h);
+  max-width: 1360px;
+  margin-inline: auto;
+}
+
+.brand {
+  display: inline-flex;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+/* ---------------- Desktop navigation ---------------- */
+.desktopNav {
+  display: none;
+  flex: 1;
+  justify-content: center;
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 13px;
+  border-radius: var(--r-pill);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  color: inherit;
+  transition: background var(--dur-fast) var(--ease-soft),
+    color var(--dur-fast) var(--ease-soft);
+}
+
+.header:not(.solid) .navLink:hover,
+.navLinkOpen {
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.solid .navLink:hover,
+.solid .navLinkOpen {
+  background: rgba(0, 55, 122, 0.07);
+  color: var(--navy);
+}
+
+.chevron {
+  opacity: 0.7;
+  transition: transform var(--dur) var(--ease-out);
+}
+
+.navLinkOpen .chevron {
+  transform: rotate(180deg);
+}
+
+/* Dropdown panel */
+.panel {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 50%;
+  width: 348px;
+  padding-top: 12px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, -6px);
+  transition: opacity var(--dur) var(--ease-soft), transform var(--dur) var(--ease-out),
+    visibility var(--dur);
+  z-index: 5;
+}
+
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 14px;
+}
+
+.panelOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.panelList {
+  padding: 8px;
+  border-radius: 18px;
+  background: var(--cream-paper);
+  color: var(--ink);
+  box-shadow: 0 18px 50px -18px rgba(0, 42, 92, 0.35),
+    0 2px 6px rgba(0, 42, 92, 0.06);
+  border: 1px solid rgba(0, 55, 122, 0.08);
+}
+
+.panelLink {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 12px;
+  transition: background var(--dur-fast) var(--ease-soft);
+}
+
+.panelLink:hover {
+  background: rgba(0, 55, 122, 0.055);
+}
+
+.panelLabel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--navy-deep);
+}
+
+.panelArrow {
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: opacity var(--dur), transform var(--dur) var(--ease-out);
+}
+
+.panelLink:hover .panelArrow {
+  opacity: 1;
+  transform: none;
+}
+
+.panelNote {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.panelFoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px 10px;
+  border-radius: 0 0 18px 18px;
+  margin-top: -8px;
+  padding-top: 18px;
+  background: var(--navy);
+  color: var(--sand);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.liveDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 4px rgba(217, 180, 92, 0.16);
+  animation: pulse 2.6s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 0 7px rgba(217, 180, 92, 0.05);
+  }
+}
+
+/* ---------------- Right side actions ---------------- */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  /* Always hugging the trailing edge, so the centred brand has no competition. */
+  margin-inline-start: auto;
+}
+
+.locale {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: var(--r-pill);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  color: inherit;
+  transition: background var(--dur-fast) var(--ease-soft);
+}
+
+.locale:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.solid .locale:hover {
+  background: rgba(0, 55, 122, 0.07);
+}
+
+.localeDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  opacity: 0.8;
+}
+
+.cta {
+  display: none;
+  align-items: center;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: var(--r-pill);
+  background: var(--white);
+  color: var(--navy-deep);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: background var(--dur) var(--ease-soft), color var(--dur) var(--ease-soft);
+}
+
+.cta:hover {
+  background: var(--gold);
+  color: var(--navy-deep);
+}
+
+.solid .cta {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.solid .cta:hover {
+  background: var(--gold);
+  color: var(--navy-deep);
+}
+
+.burger {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: inherit;
+  transition: background var(--dur-fast) var(--ease-soft);
+}
+
+.burger:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.solid .burger:hover {
+  background: rgba(0, 55, 122, 0.07);
+}
+
+.burgerLine {
+  width: 22px;
+  height: 1.5px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+/* ---------------- Mobile sheet ---------------- */
+.sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  padding: 20px var(--gutter) 32px;
+  background: var(--navy-deep);
+  color: var(--cream);
+  transform: translateY(-102%);
+  visibility: hidden;
+  transition: transform 560ms var(--ease-out), visibility 560ms;
+  overscroll-behavior: contain;
+}
+
+.sheetOpen {
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.sheetTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+
+.sheetClose {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line-light);
+  color: var(--cream);
+}
+
+.sheetNav {
+  flex: 1;
+  margin-top: var(--s-7);
+  overflow-y: auto;
+}
+
+.sheetNav ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.sheetNav > ul > li {
+  border-bottom: 1px solid var(--line-light);
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.sheetOpen .sheetNav > ul > li {
+  animation: sheetIn 560ms var(--ease-out) forwards;
+}
+
+/* Dropdown children of a parent item, listed under it in the sheet. */
+.sheetSub {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: -8px 0 16px;
+}
+
+.sheetNav .sheetSub a {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--sand);
+  padding: 0;
+}
+
+.sheetNav .sheetSub a:hover {
+  color: var(--gold);
+}
+
+@keyframes sheetIn {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sheetNav a {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 18px 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 7vw, 2.1rem);
+  font-variation-settings: "SOFT" 40, "WONK" 1, "opsz" 40;
+  color: var(--cream);
+}
+
+.sheetIndex {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  color: var(--sand);
+  opacity: 0.65;
+}
+
+.sheetFoot {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-top: 24px;
+}
+
+/* Desktop sheet: a centred column instead of a full-bleed phone layout. */
+@media (min-width: 1000px) {
+  .sheet {
+    padding-inline: max(var(--gutter), calc((100vw - 1180px) / 2));
+  }
+}
+
+.sheetFoot > a {
+  width: 100%;
+  background: var(--gold);
+  color: var(--navy-deep);
+  min-height: 52px;
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--line-light);
+  color: var(--sand);
+  transition: background var(--dur), color var(--dur);
+}
+
+.socials a:hover {
+  background: var(--gold);
+  color: var(--navy-deep);
+  border-color: var(--gold);
+}
+
+/* ---------------- Breakpoints ---------------- */
+@media (min-width: 600px) {
+  .cta,
+  .locale {
+    display: inline-flex;
+  }
+}
+
+/* Under 1320px the bar is: mark at the start, actions at the end, links in the
+   sheet. The links only split around the centred mark when there is room for
+   the widest locale (German). */
+@media (min-width: 1320px) {
+  /* The mark holds the true centre of the bar; the link row splits around it,
+     so both halves of the header stay occupied at every scroll position. */
+  .bar {
+    position: relative;
+  }
+
+  .brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .desktopNav {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-5);
+    min-width: 0;
+  }
+
+  .navLink {
+    white-space: nowrap;
+  }
+
+  .actions {
+    margin-inline-start: 0;
+  }
+
+  /* Edge panels would otherwise hang past the viewport. */
+  .navList:first-child > .navItem:first-child > .panel {
+    left: auto;
+    inset-inline-start: 0;
+    transform: translateY(-6px);
+  }
+
+  .navList:first-child > .navItem:first-child > .panelOpen {
+    transform: translateY(0);
+  }
+
+  .navList:last-child > .navItem:last-child > .panel {
+    left: auto;
+    inset-inline-end: 0;
+    transform: translateY(-6px);
+  }
+
+  .navList:last-child > .navItem:last-child > .panelOpen {
+    transform: translateY(0);
+  }
+
+  .sheetNav a {
+    padding: 13px 0;
+    font-size: 1.55rem;
+  }
+
+  .burger {
+    display: none;
+  }
+}
+
+/* 1320–1439: the full split row still has to fit French, the widest locale. */
+@media (min-width: 1320px) and (max-width: 1439px) {
+  .navLink {
+    padding-inline: 8px;
+  }
+}

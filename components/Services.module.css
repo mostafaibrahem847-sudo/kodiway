@@ -1,0 +1,126 @@
+.section {
+  background: var(--cream-warm);
+  padding-block: clamp(48px, 6vw, 88px);
+  border-top: 1px solid var(--line);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3.8vw, 2.5rem);
+  font-weight: 300;
+  line-height: 1.07;
+  letter-spacing: -0.022em;
+  color: var(--navy-deep);
+}
+
+.title em {
+  font-style: italic;
+  font-variation-settings: "SOFT" 80, "WONK" 0, "opsz" 48;
+}
+
+.copy {
+  max-width: 42ch;
+  font-size: 0.9375rem;
+  line-height: 1.62;
+  color: var(--ink-soft);
+}
+
+.list {
+  border-top: 1px solid var(--line-strong);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 30px 1fr 26px;
+  gap: 14px;
+  align-items: start;
+  padding: 20px 6px;
+  border-bottom: 1px solid var(--line);
+  transition: background var(--dur-fast) var(--ease-soft), padding-inline var(--dur) var(--ease-out);
+}
+
+.row:hover {
+  background: rgba(0, 55, 122, 0.04);
+  padding-inline: 12px 6px;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+  padding-top: 6px;
+}
+
+.rowBody {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rowTitle {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--navy-deep);
+}
+
+.rowCopy {
+  max-width: 52ch;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.rowArrow {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  color: var(--navy);
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: opacity var(--dur), transform var(--dur) var(--ease-out);
+}
+
+.row:hover .rowArrow {
+  opacity: 1;
+  transform: none;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: clamp(40px, 7vw, 100px);
+    align-items: start;
+  }
+
+  .intro {
+    position: sticky;
+    top: 130px;
+  }
+
+  .row {
+    padding-block: 24px;
+  }
+
+  .rowTitle {
+    font-size: 1.4375rem;
+  }
+}

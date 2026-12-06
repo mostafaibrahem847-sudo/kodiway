@@ -1,0 +1,190 @@
+.section {
+  background: var(--cream-warm);
+  padding-block: clamp(48px, 6vw, 88px) clamp(64px, 8vw, 110px);
+}
+
+.headTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.coords {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.headGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  padding-top: clamp(24px, 4vw, 44px);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4.8vw, 3.25rem);
+  font-weight: 300;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  color: var(--navy-deep);
+}
+
+.title em {
+  font-style: italic;
+  font-weight: 500;
+  font-variation-settings: "SOFT" 80, "WONK" 0, "opsz" 48;
+}
+
+.headCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 46ch;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+/* Region table ------------------------------------------------------- */
+.regions {
+  margin-top: clamp(36px, 5vw, 64px);
+}
+
+.regionsHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+}
+
+.regionsLabel {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.regionsCount {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  color: var(--navy);
+}
+
+.tableHead {
+  display: none;
+  grid-template-columns: 34px 1fr 140px 62px;
+  gap: 12px;
+  padding: 0 10px 10px;
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.tableHead span:nth-child(3),
+.tableHead span:nth-child(4) {
+  text-align: end;
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+}
+
+.table li {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 10px;
+  border-bottom: 1px solid var(--line);
+  transition: background var(--dur-fast) var(--ease-soft),
+    padding-inline-start var(--dur) var(--ease-out);
+}
+
+.table li:hover {
+  background: rgba(0, 55, 122, 0.045);
+  padding-inline-start: 16px;
+}
+
+.index {
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  color: var(--ink-faint);
+}
+
+.regionName {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--navy-deep);
+}
+
+.since,
+.hectares {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  text-align: end;
+  white-space: nowrap;
+}
+
+.since {
+  display: none;
+  grid-column: 4;
+}
+
+.tableNote {
+  margin-top: 14px;
+  max-width: 46ch;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--ink-faint);
+}
+
+@media (min-width: 520px) {
+  .coords {
+    display: inline;
+  }
+
+  .tableHead {
+    display: grid;
+  }
+
+  .table li {
+    grid-template-columns: 34px minmax(0, 1fr) 108px 54px;
+    gap: 12px;
+  }
+
+  .since {
+    display: inline;
+  }
+}
+
+@media (min-width: 900px) {
+  .headGrid {
+    grid-template-columns: 1fr 0.85fr;
+    align-items: end;
+    gap: 40px;
+  }
+
+  .headCopy {
+    justify-self: end;
+  }
+}

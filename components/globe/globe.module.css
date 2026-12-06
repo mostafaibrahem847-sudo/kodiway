@@ -1,0 +1,366 @@
+/* Filled globe + field-site cards -------------------------------- */
+
+.block {
+  margin-top: clamp(24px, 3.6vw, 40px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+/* ---------------- Stage ---------------- */
+.stage {
+  /* How far the drawing surface outgrows the panel, per side. The sphere ends up
+     ~17-21px past the panel edge on desktop and flush inside it on phones. */
+  --globe-spill: clamp(20px, 6vw, 60px);
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1.2vw, 12px);
+  min-width: 0;
+  padding: clamp(14px, 2vw, 20px);
+  border-radius: var(--r-panel);
+  background:
+    radial-gradient(120% 85% at 50% 40%, #0D4A86 0%, var(--navy-deep) 56%, #01182F 100%);
+  color: var(--cream);
+  /* Deliberately not clipped: the globe is drawn past the panel edge. */
+  overflow: visible;
+}
+
+/* Scrim so the corner labels stay legible where the sphere passes behind them. */
+.stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+  background:
+    linear-gradient(to bottom, rgba(1, 20, 44, 0.92), rgba(1, 20, 44, 0) 16%),
+    linear-gradient(to top, rgba(1, 20, 44, 0.92), rgba(1, 20, 44, 0) 16%);
+}
+
+.stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(243, 239, 227, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(243, 239, 227, 0.035) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(90% 80% at 50% 45%, #000 30%, transparent 78%);
+}
+
+.stageHead {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(243, 239, 227, 0.66);
+}
+
+.stageLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.liveDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 4px rgba(217, 180, 92, 0.14);
+  animation: livePulse 2.8s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  50% {
+    box-shadow: 0 0 0 8px rgba(217, 180, 92, 0);
+  }
+}
+
+.readout {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 1em;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+.readoutLabel {
+  color: rgba(243, 239, 227, 0.4);
+}
+
+.readout strong {
+  font-weight: 500;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+}
+
+.canvasWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  min-height: 220px;
+  touch-action: pan-y;
+}
+
+.canvas {
+  /* Out of flow on purpose: the panel keeps its size, the drawing surface
+     outgrows it by --globe-spill on every side so the sphere breaks out. */
+  position: absolute;
+  inset-block-start: calc(-1 * var(--globe-spill));
+  inset-inline-start: calc(-1 * var(--globe-spill));
+  z-index: 1;
+  display: block;
+  width: calc(100% + 2 * var(--globe-spill));
+  aspect-ratio: 1 / 1;
+  /* Square two ways: the ratio, plus a percentage height that resolves to the
+     same value whenever the wrap is square (which it is). */
+  height: calc(100% + 2 * var(--globe-spill));
+  /* No hit area of its own: hover and focus belong to the site cards. */
+  pointer-events: none;
+}
+
+.haloGlow {
+  position: absolute;
+  inset-block-start: calc(-1 * var(--globe-spill));
+  inset-inline-start: calc(-1 * var(--globe-spill));
+  width: calc(100% + 2 * var(--globe-spill));
+  aspect-ratio: 1 / 1;
+  height: calc(100% + 2 * var(--globe-spill));
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at 50% 46%,
+    rgba(217, 180, 92, 0.14),
+    rgba(169, 195, 222, 0.06) 44%,
+    transparent 68%
+  );
+  filter: blur(8px);
+}
+
+.stageFoot {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 2.4em;
+}
+
+.footText {
+  max-width: 48ch;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: rgba(243, 239, 227, 0.72);
+}
+
+.sites,
+.reset {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sites {
+  color: rgba(243, 239, 227, 0.42);
+}
+
+.reset {
+  padding-bottom: 3px;
+  color: var(--gold);
+  border-bottom: 1px solid rgba(217, 180, 92, 0.38);
+  transition: color var(--dur) var(--ease-soft), border-color var(--dur) var(--ease-soft);
+}
+
+.reset:hover {
+  color: var(--white);
+  border-color: var(--white);
+}
+
+/* WebGL fallback */
+.fallback {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+  color: rgba(243, 239, 227, 0.6);
+}
+
+.fallback svg {
+  width: min(76%, 280px);
+  height: auto;
+  color: rgba(243, 239, 227, 0.5);
+}
+
+.fallback p {
+  max-width: 34ch;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+/* ---------------- Cards ---------------- */
+.cards {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-top: 1px solid var(--line-strong);
+}
+
+.cardItem {
+  min-width: 0;
+}
+
+.card {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 6px 14px;
+  width: 100%;
+  padding: 13px 2px 14px;
+  overflow: hidden;
+  text-align: start;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  transition: color 0.35s var(--ease-soft);
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--gold);
+  transform: scaleY(0);
+  transform-origin: 50% 100%;
+  will-change: transform;
+}
+
+.cardTop {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  transition: color 0.35s var(--ease-soft);
+}
+
+.cardCoords {
+  direction: ltr;
+  unicode-bidi: isolate;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.cardCity {
+  font-family: var(--font-serif);
+  font-size: clamp(1.2rem, 1.8vw, 1.4rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--navy-deep);
+  transition: color 0.35s var(--ease-soft);
+}
+
+.cardMetric {
+  padding-bottom: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.05em;
+  color: var(--navy);
+  transition: color 0.35s var(--ease-soft);
+}
+
+.cardMeta {
+  grid-column: 1 / -1;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+  transition: color 0.35s var(--ease-soft);
+}
+
+.cardActive .cardTop,
+.cardActive .cardMeta {
+  color: rgba(0, 42, 92, 0.72);
+}
+
+.cardActive .cardMetric {
+  color: var(--navy-deep);
+}
+
+/* ---------------- Responsive ---------------- */
+@media (min-width: 720px) {
+  /* The block runs as an inset module: ~25% smaller than the column it sits
+     in, centred, so the stage and the site list shrink by the same factor. */
+  .block {
+    max-width: 75%;
+    margin-inline: auto;
+  }
+
+  .grid {
+    gap: 18px;
+  }
+}
+
+@media (min-width: 720px) and (max-width: 1023px) {
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .block {
+    /* Columns keep their width while the gap between them grows. */
+    max-width: 79%;
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: clamp(32px, 5vw, 76px);
+  }
+}
+
+@media (max-width: 420px) {
+  .canvasWrap {
+    min-height: 210px;
+  }
+
+  .stageFoot {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "title": "Kodiaway — Regenerative Liefernetzwerke",
+    "description": "Kodiaway verbindet Erzeuger, Genossenschaften und Käufer in einer rechenschaftspflichtigen Kette: Praxisdaten auf Feldebene, verifizierte Ergebnisse und faire Erlöse am Ursprung.",
+    "keywords": [
+      "regenerative Landwirtschaft",
+      "Lieferkettentransparenz",
+      "Scope 3",
+      "CO₂-Entnahmen",
+      "nachhaltige Beschaffung"
+    ],
+    "ogTitle": "Kodiaway — Regenerative Liefernetzwerke",
+    "ogDescription": "Belege auf Feldebene, verifizierte Ergebnisse und faire Erlöse am Ursprung. Ein leiserer Weg zu einer Lieferkette, die mehr zurückgibt."
+  },
+  "a11y": {
+    "skip": "Zum Inhalt springen",
+    "primaryNav": "Hauptnavigation",
+    "mobileNav": "Mobile Navigation",
+    "announcements": "Neueste Mitteilungen",
+    "testimonials": "Partnerstimmen, scrollbar",
+    "prevTestimonial": "Vorherige Stimme",
+    "nextTestimonial": "Nächste Stimme",
+    "networkMap": "Abstrakte Karte der Beschaffungsregionen von Kodiaway in Amerika, Afrika, Asien und Australien",
+    "hubMap": "Abstrakte Karte mit Markierung für den Standort Rotterdam",
+    "globe": "Drahtgitter-Globus mit den Feldstandorten von Kodiaway",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "home": "Kodiaway — Startseite",
+    "linkedin": "Kodiaway auf LinkedIn",
+    "instagram": "Kodiaway auf Instagram",
+    "x": "Kodiaway auf X",
+    "youtube": "Kodiaway auf YouTube",
+    "changeLanguage": "Sprache ändern",
+    "languageMenu": "Sprache wählen"
+  },
+  "common": {
+    "getInTouch": "Kontakt aufnehmen",
+    "contact": "Kontakt",
+    "season": "Saison 2026 · Anmeldung offen"
+  },
+  "nav": {
+    "items": [
+      {
+        "label": "Für Erzeuger",
+        "children": [
+          { "label": "Programme", "note": "Verträge, Boden und saisonale Begleitung" },
+          { "label": "So funktionieren Zahlungen", "note": "Abrechnung im Erntefenster" },
+          { "label": "Feldnachweise", "note": "Ein Datensatz pro Feld und Saison" }
+        ]
+      },
+      {
+        "label": "Für Käufer",
+        "children": [
+          { "label": "Beschaffungsprogramme", "note": "Scope 3 mit Papierspur" },
+          { "label": "Berichtspaket", "note": "CSRD-, SBTi- und GHG-Protocol-Zeilen" },
+          { "label": "Umfang & Regionen", "note": "Neun Regionen, ein Register" }
+        ]
+      },
+      { "label": "Für Partner" },
+      { "label": "Unsere Leistungen" },
+      { "label": "Über uns" },
+      { "label": "Feldnotizen" }
+    ]
+  },
+  "ticker": {
+    "label": "Neueste Mitteilungen",
+    "items": [
+      "Feldnotiz 01 — das Wirkungsregister 2026 ist online",
+      "Kodiaway tritt dem Open Soil Registry bei",
+      "Wir beschaffen jetzt in neun Regionen",
+      "48 Mio. $ seit 2023 an Erzeuger zurückgegeben"
+    ]
+  },
+  "hero": {
+    "sideNote": "Feldregister — Saison 2026",
+    "kicker": "Regenerative Beschaffung, auf dem Feld gemessen",
+    "titleLead": "Liefernetzwerke, die",
+    "titleStrong": "dem Land etwas zurückgeben",
+    "sub": "Belege auf Feldebene, verifizierte Ergebnisse und faire Erlöse am Ursprung — eine rechenschaftspflichtige Kette vom Boden bis ins Regal.",
+    "growerCta": "Ich bin Erzeuger",
+    "buyerCta": "Ich bin Käufer",
+    "scroll": "Zum Erkunden scrollen",
+    "impactLink": "Wirkung 2026 ansehen"
+  },
+  "benefits": {
+    "blocks": [
+      {
+        "id": "growers",
+        "eyebrow": "Erzeuger & Landbewahrer",
+        "titleLead": "Vorteile für",
+        "titleStrong": "Erzeuger & Viehhalter",
+        "intro": "Wir beginnen jedes Gespräch mit einer Frage: Steht der Betrieb in der nächsten Saison besser da? Ist die Antwort unklar, geht das Programm nicht live.",
+        "items": [
+          {
+            "title": "Vertragswert statt Schätzung",
+            "body": "Preise, die die tatsächlichen Kosten Ihrer Umstellung abbilden und jede Saison mit Ihnen geprüft werden."
+          },
+          {
+            "title": "Auszahlung innerhalb der Saison",
+            "body": "Abrechnung vor dem nächsten Pflanzfenster, jeder Abzug im Register nachvollziehbar."
+          },
+          {
+            "title": "Ein Agronom in Ihrer Region",
+            "body": "Lokale Begleitung bei der Reihenfolge der Maßnahmen, der Bodenprobenahme und der Dokumentation dessen, was sich wirklich verändert hat."
+          },
+          {
+            "title": "Ein Weg, kein Sprung",
+            "body": "Beginnen Sie mit einem Feld oder einer Maßnahme. Erweitern Sie erst, wenn die Zahlen für Sie aufgehen."
+          }
+        ],
+        "imageAlt": "Hände mit dunkler Erde und jungen Zwischenfruchtsetzlingen",
+        "cardLink": "Das Erzeugerprogramm entdecken",
+        "caption": "Regenerativ in der Praxis"
+      },
+      {
+        "id": "buyers",
+        "eyebrow": "Käufer & Marken",
+        "titleLead": "Vorteile für",
+        "titleStrong": "Käufer & Marken",
+        "intro": "Einkaufsteams brauchen kein weiteres Dashboard. Sie brauchen Belege, die eine Prüfung überstehen, und eine Zahl, die sie im Jahresbericht verteidigen können.",
+        "items": [
+          {
+            "title": "Standardmäßig prüfungsfähig",
+            "body": "Belegpakete, direkt auf CSRD-, SBTi- und GHG-Protocol-Berichtszeilen abgebildet."
+          },
+          {
+            "title": "Nach Ihrem Kalender",
+            "body": "Meilensteine entlang Ihrer Einkaufszyklen und Offenlegungsfristen — nicht unserer."
+          },
+          {
+            "title": "Fortschritt, den Sie sehen",
+            "body": "Ein laufendes Verzeichnis von Hektar, Maßnahmen und verifizierten Ergebnissen hinter jeder Lieferung."
+          },
+          {
+            "title": "Skalierung, die ankommt",
+            "body": "2,1 Millionen Hektar unter aktiver Bewirtschaftung in neun Beschaffungsregionen."
+          }
+        ],
+        "imageAlt": "Luftbild eines Flickenteppichs aus Feldern, Hecken und einem Fluss",
+        "cardLink": "Das Käufer-Playbook ansehen",
+        "caption": "Belege stromabwärts"
+      }
+    ]
+  },
+  "impact": {
+    "eyebrow": "Wirkung seit 2023",
+    "title": "Bisherige Wirkung von Kodiaway",
+    "note": "Von Dritten verifiziert · vierteljährlich geprüft",
+    "stats": [
+      { "label": "Hektar unter\naktiver Bewirtschaftung" },
+      { "label": "An Erzeuger und lokale\nPartner zurückgegeben" },
+      { "label": "tCO₂e gebunden\noder vermieden" },
+      { "label": "Beschaffungs-\nregionen" }
+    ],
+    "foot": "Die Zahlen umfassen alle aktiven Programme mit Stand September 2026 und schließen modellierte oder prognostizierte Ergebnisse aus.",
+    "link": "Die Methodik lesen"
+  },
+  "network": {
+    "eyebrow": "Globale Verbindungen",
+    "coords": "51,92° N / 4,48° O — Hub",
+    "titleLine1": "Neun Regionen.",
+    "titleLine2": "Eine rechenschaftspflichtige Kette.",
+    "copy": "Kodiaway führt Programme mit lokalen Partnern durch — Genossenschaften, Agronomen und First-Mile-Aggregatoren —, damit die Menschen, die dem Boden am nächsten sind, die Beziehung und den Datensatz halten.",
+    "link": "Partner in Ihrer Region werden",
+    "tableHead": ["Region", "Unter Bewirtschaftung", "Seit"],
+    "tableNote": "Die Zahlen sind aktive Hektar, eingeschrieben zum Abschluss der Saison 2025/26.",
+    "mapHead": "Abdeckungsfeld",
+    "mapLive": "Live-Register",
+    "mapFoot": ["9 Regionen", "2,1 Mio. ha", "3 Kontinente"],
+    "regions": {
+      "CA": { "name": "Kanada", "hectares": "180 Tsd. ha" },
+      "US": { "name": "Vereinigte Staaten", "hectares": "610 Tsd. ha" },
+      "MX": { "name": "Mexiko", "hectares": "140 Tsd. ha" },
+      "BR": { "name": "Brasilien", "hectares": "420 Tsd. ha" },
+      "AR": { "name": "Argentinien", "hectares": "265 Tsd. ha" },
+      "KE": { "name": "Kenia", "hectares": "95 Tsd. ha" },
+      "IN": { "name": "Indien", "hectares": "210 Tsd. ha" },
+      "TH": { "name": "Thailand", "hectares": "110 Tsd. ha" },
+      "AU": { "name": "Australien", "hectares": "70 Tsd. ha" }
+    }
+  },
+  "globe": {
+    "stageLabel": "Feldstandorte",
+    "readoutIdle": "Dreht automatisch",
+    "readoutActive": "Gefunden",
+    "hint": "Standort mit der Maus berühren, fokussieren oder antippen, um ihn auf dem Globus zu finden.",
+    "sites": "6 Standorte",
+    "hectares": "unter Bewirtschaftung",
+    "since": "Seit",
+    "reset": "Drehung fortsetzen",
+    "failed": "Der interaktive Globus benötigt WebGL. Die Standortkarten unten listen weiterhin alle Orte.",
+    "hemispheres": { "north": "N", "south": "S", "east": "O", "west": "W" },
+    "cities": [
+      {
+        "slug": "rotterdam",
+        "city": "Rotterdam",
+        "country": "Niederlande",
+        "role": "Globaler Hub",
+        "focus": "Programmgestaltung, Käuferberichte und Abrechnung.",
+        "hectares": "HQ",
+        "since": "2023"
+      },
+      {
+        "slug": "nairobi",
+        "city": "Nairobi",
+        "country": "Kenia",
+        "role": "Ostafrika",
+        "focus": "Aggregation von Kleinbauern und lokale agronomische Begleitung.",
+        "hectares": "95 Tsd. ha",
+        "since": "2025"
+      },
+      {
+        "slug": "sao-paulo",
+        "city": "São Paulo",
+        "country": "Brasilien",
+        "role": "Südamerika",
+        "focus": "Großflächige regenerative Umstellungen von Ackerbau und Weideland.",
+        "hectares": "420 Tsd. ha",
+        "since": "2023"
+      },
+      {
+        "slug": "winnipeg",
+        "city": "Winnipeg",
+        "country": "Kanada",
+        "role": "Nordamerika",
+        "focus": "Einführung von Zwischenfrüchten in Prärie-Getriebebetrieben.",
+        "hectares": "180 Tsd. ha",
+        "since": "2023"
+      },
+      {
+        "slug": "hyderabad",
+        "city": "Hyderabad",
+        "country": "Indien",
+        "role": "Südasien",
+        "focus": "Baumwoll- und Reissysteme mit genossenschaftlich geführten Aufzeichnungen.",
+        "hectares": "210 Tsd. ha",
+        "since": "2024"
+      },
+      {
+        "slug": "melbourne",
+        "city": "Melbourne",
+        "country": "Australien",
+        "role": "Ozeanien",
+        "focus": "Weideland und Basislinien für Bodenkohlenstoff.",
+        "hectares": "70 Tsd. ha",
+        "since": "2025"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Unsere Leistungen",
+    "titleLine1": "Der unspektakuläre",
+    "titleLine2": "Teil der Arbeit.",
+    "copy": "Jeder kann ein Ziel veröffentlichen. Wir übernehmen den Teil zwischen Zusage und Zahlung: Gestaltung, Messung, Verträge und das Papier, das es real macht.",
+    "link": "So läuft ein Programm ab",
+    "items": [
+      {
+        "title": "Programmgestaltung",
+        "body": "Maßnahmenmenüs, Additionalitätslogik und Zahlungsbänder rund um die Agronomie Ihrer Region — keine von anderswo importierte Vorlage."
+      },
+      {
+        "title": "Felddaten & MRV",
+        "body": "Bodenproben, Satellitenprüfungen und eine Nachweiskette, die standhält, wenn ein Dritter fragt, wie eine Zahl entstanden ist."
+      },
+      {
+        "title": "Verträge & Zahlungen",
+        "body": "Mehrjährige Erzeugervereinbarungen, Abrechnung in lokaler Währung und ein Zahlungsweg, der Genossenschaften und ihre Mitglieder erreicht."
+      },
+      {
+        "title": "Berichterstattung & Assurance",
+        "body": "Käuferfertige Belege, abgebildet auf CSRD, SBTi und GHG Protocol, mit klarer Grenze zwischen gemessen, modelliert und unbekannt."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Geschätzte Partner",
+    "titleLine1": "Notizen von den Menschen,",
+    "titleLine2": "die die Arbeit machen.",
+    "hint": "Ziehen oder scrollen, um mehr zu lesen",
+    "items": [
+      {
+        "quote": "Wir haben aufgehört zu raten, was unsere Umstellung wert ist. Kodiaway legte eine echte Zahl auf den Tisch und zahlte sie, bevor wir wieder pflanzten.",
+        "name": "Marta Oliveira",
+        "role": "Erzeugerin in dritter Generation",
+        "org": "Vale Verde Farms",
+        "initials": "MO"
+      },
+      {
+        "quote": "Das Belegpaket war das erste, das unsere Prüfer ohne Nachrunde akzeptierten. Allein das hat verändert, wie unser Vorstand über Scope 3 spricht.",
+        "name": "Daniel Achebe",
+        "role": "Leiter nachhaltige Beschaffung",
+        "org": "Northline Foods",
+        "initials": "DA"
+      },
+      {
+        "quote": "Unsere Genossenschaftsmitglieder sind vorsichtig bei neuen Systemen. Kodiaway begann mit einem Feld, dann einem zweiten. Zwei Saisons später ist der Großteil dabei.",
+        "name": "Ruth Kamau",
+        "role": "Programmleiterin",
+        "org": "Highland Growers Co-op",
+        "initials": "RK"
+      },
+      {
+        "quote": "Überzeugt hat uns die Ehrlichkeit darüber, was noch nicht messbar ist. Lieber eine kleinere wahre Zahl als eine große erfundene.",
+        "name": "Tobias Lindqvist",
+        "role": "Leiter Nachhaltigkeit",
+        "org": "Fieldmark Partners",
+        "initials": "TL"
+      }
+    ]
+  },
+  "news": {
+    "eyebrow": "Feldnotizen",
+    "titleLine1": "Lautes Nachdenken über",
+    "titleLine2": "die Arbeit der Umstellung.",
+    "all": "Alle Notizen",
+    "read": "Notiz lesen",
+    "items": [
+      {
+        "category": "Feldnotizen",
+        "date": "12. November 2026",
+        "title": "Was eine Bodenprobe Ihnen sagen kann — und was nicht",
+        "excerpt": "Ein praktischer Leitfaden zum Lesen der ersten drei Saisons an Bodenkohlenstoffdaten, ohne zu viel zu behaupten.",
+        "alt": "Bodenprobenahme auf einem Feld bei Sonnenaufgang"
+      },
+      {
+        "category": "Methodik",
+        "date": "28. Oktober 2026",
+        "title": "Eine Basislinie aufbauen, die einer Prüfung standhält",
+        "excerpt": "Warum wir unsere kontrafaktischen Annahmen veröffentlichen und wie Erzeuger sie infrage stellen können.",
+        "alt": "Reihen junger Pflanzen mit Messpfählen"
+      },
+      {
+        "category": "Programme",
+        "date": "09. Oktober 2026",
+        "title": "Neun Regionen, ein Belegstandard",
+        "excerpt": "Wie ein in Mato Grosso entworfenes Programm für das Rift Valley angepasst — nicht kopiert — wurde.",
+        "alt": "Flussdelta aus der Luft durch Ackerland"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Saison 2026 · Anmeldung offen",
+    "titleLead": "Beginnen Sie mit",
+    "titleEm": "einem Feld.",
+    "sub": "Keine Piloten ohne Ende. Wir erfassen ein Feld, bepreisen die Maßnahmenänderung und zeigen Ihnen das Register, bevor Sie sich zu etwas verpflichten.",
+    "primary": "Mit Kodiaway sprechen",
+    "secondary": "Die Methodik lesen",
+    "ledgerHead": "Die ersten 40 Tage",
+    "ledgerTag": "Unverbindlich",
+    "steps": [
+      { "title": "Feld erfasst", "note": "Grenzen, Fruchtfolgehistorie, Bodenzonen", "when": "Tag 0–5" },
+      { "title": "Basislinie bepreist", "note": "Maßnahmenkosten, erwartetes Ergebnis, Zahlungsband", "when": "Tag 6–20" },
+      { "title": "Vertrag unterzeichnet", "note": "Mehrjahreslaufzeit, lokale Währung, erste Zahlung", "when": "Tag 21–40" }
+    ],
+    "ledgerFoot": "Typischer Weg vom ersten Anruf zum unterzeichneten Feld. Erzeugern werden Erfassung und Basislinie nie berechnet."
+  },
+  "footer": {
+    "newsletterTitle": "Feldnotizen,",
+    "newsletterTitleEm": "einmal im Monat.",
+    "newsletterCopy": "Boden, Beschaffung und die Ökonomie der Umstellung — geschrieben von denen, die über die Felder gehen.",
+    "newsletterLabel": "Newsletter",
+    "hubTitle": "Wo Sie uns finden",
+    "hubLive": "MEZ 09:00–18:00",
+    "hubCity": "Rotterdam",
+    "hubRole": "Hauptsitz",
+    "address": ["Westblaak 92", "3012 KM Rotterdam", "Niederlande"],
+    "statement": "Ein leiserer Weg zu einer Lieferkette, die mehr zurückgibt als sie nimmt.",
+    "columns": [
+      {
+        "id": "growers",
+        "title": "Erzeuger",
+        "links": ["Programme", "Zahlungen", "Feldbegleitung", "Erzeugerbedingungen"]
+      },
+      {
+        "id": "buyers",
+        "title": "Käufer",
+        "links": ["Beschaffung", "Berichtspaket", "Regionen", "Vertrieb kontaktieren"]
+      },
+      {
+        "id": "company",
+        "title": "Unternehmen",
+        "links": ["Über uns", "Feldnotizen", "Karriere", "Presse"]
+      }
+    ],
+    "legal": "© 2026 Kodiaway B.V. — eine fiktive Marke als Frontend-Studie.",
+    "legalLinks": ["Datenschutz", "AGB", "Cookies", "Methodik", "Beschwerden"],
+    "toTop": "Nach oben",
+    "credit": "Rotterdam · Nairobi · São Paulo",
+    "design": "Designsystem v1.0"
+  },
+  "newsletter": {
+    "emailLabel": "Ihre E-Mail",
+    "placeholder": "Ihre E-Mail*",
+    "subscribe": "Abonnieren",
+    "consent": "Ich möchte gelegentliche Feldnotizen von Kodiaway erhalten.*",
+    "note": "Eine E-Mail im Monat. Abmeldung mit einem Klick. Wir geben Ihre Adresse nie weiter.",
+    "errorEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "errorConsent": "Bitte bestätigen Sie, dass Sie die Notizen erhalten möchten.",
+    "successTitle": "Sie sind auf der Liste.",
+    "successBody": "Die nächste Feldnotiz erscheint Anfang nächsten Monats."
+  },
+  "locale": {
+    "menuTitle": "Sprache",
+    "current": "Aktuelle Sprache"
+  }
+}

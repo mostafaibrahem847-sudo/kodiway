@@ -1,0 +1,254 @@
+/* Language switcher — bar (desktop header) and sheet (mobile) variants. */
+
+.wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* ---------------- Trigger ---------------- */
+.trigger {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding-inline: 14px 10px;
+  border-radius: var(--r-pill);
+  color: inherit;
+  transition: background var(--dur-fast) var(--ease-soft);
+}
+
+.trigger:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+:global(header[data-solid]) .trigger:hover {
+  background: rgba(0, 55, 122, 0.07);
+}
+
+.globe {
+  opacity: 0.7;
+}
+
+.code {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.native {
+  display: none;
+  font-size: 0.75rem;
+  opacity: 0.72;
+}
+
+.caret {
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  transition: transform var(--dur) var(--ease-out), background var(--dur-fast) var(--ease-soft);
+}
+
+:global(header[data-solid]) .caret {
+  background: rgba(0, 55, 122, 0.08);
+}
+
+.caretOpen {
+  transform: rotate(180deg);
+}
+
+/* ---------------- Panel ---------------- */
+.panel {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 10px);
+  z-index: 20;
+  width: 258px;
+  padding: 10px;
+  border-radius: 18px;
+  background: var(--cream-paper);
+  color: var(--ink);
+  border: 1px solid rgba(0, 55, 122, 0.08);
+  box-shadow: 0 22px 54px -20px rgba(0, 42, 92, 0.42),
+    0 2px 8px rgba(0, 42, 92, 0.06);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px) scale(0.985);
+  transform-origin: top end;
+  transition: opacity var(--dur) var(--ease-soft),
+    transform var(--dur) var(--ease-out), visibility var(--dur);
+}
+
+.panelOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.panelHead {
+  padding: 6px 10px 8px;
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 12px;
+  text-align: start;
+  color: var(--navy-deep);
+  transition: background var(--dur-fast) var(--ease-soft);
+}
+
+.option:hover {
+  background: rgba(0, 55, 122, 0.055);
+}
+
+.optionCurrent {
+  background: rgba(0, 55, 122, 0.07);
+}
+
+.optionCode {
+  flex-shrink: 0;
+  width: 26px;
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+}
+
+.optionNames {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1;
+}
+
+.optionNative {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.optionEnglish {
+  font-size: 0.6875rem;
+  color: var(--ink-soft);
+}
+
+.optionCheck {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  color: var(--navy-deep);
+}
+
+.optionCurrent .optionCheck {
+  background: var(--gold);
+}
+
+/* ---------------- Sheet variant ---------------- */
+.sheet {
+  width: 100%;
+}
+
+.sheet .trigger {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 52px;
+  padding-inline: 16px;
+  border: 1px solid var(--line-light);
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.sheet .trigger:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sheet .native {
+  display: inline;
+  margin-inline-end: auto;
+  margin-inline-start: 2px;
+  font-size: 0.9375rem;
+  opacity: 1;
+}
+
+.sheet .caret {
+  order: 3;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.sheet .panel {
+  /* Closed panels must not hold height in the sheet, or the language row
+     pushes the navigation and the CTA off the screen. */
+  display: none;
+  position: static;
+  width: 100%;
+  margin-top: 8px;
+  box-shadow: none;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--line-light);
+  transform: none;
+}
+
+.sheet .panelOpen {
+  display: block;
+}
+
+.sheet .option {
+  color: var(--cream);
+}
+
+.sheet .option:hover,
+.sheet .optionCurrent {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.sheet .optionCode,
+.sheet .panelHead {
+  color: rgba(243, 239, 227, 0.5);
+}
+
+.sheet .optionEnglish {
+  color: rgba(243, 239, 227, 0.58);
+}
+
+.sheet .optionCheck {
+  color: var(--navy-deep);
+}
+
+/* ---------------- Breakpoints ---------------- */
+@media (min-width: 600px) {
+  .trigger {
+    display: inline-flex;
+  }
+
+  .sheet .trigger {
+    display: flex;
+  }
+}
+
+@media (min-width: 1180px) {
+  .native {
+    display: inline;
+  }
+}

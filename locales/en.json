@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "title": "Kodiaway — Regenerative supply networks",
+    "description": "Kodiaway connects growers, cooperatives and buyers in one accountable chain: field-level practice data, verified outcomes and fair returns at origin.",
+    "keywords": [
+      "regenerative agriculture",
+      "supply chain traceability",
+      "scope 3",
+      "carbon removals",
+      "sustainable sourcing"
+    ],
+    "ogTitle": "Kodiaway — Regenerative supply networks",
+    "ogDescription": "Field-level evidence, verified outcomes and fair returns at origin. A quieter way to build a supply chain that gives back."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "primaryNav": "Primary",
+    "mobileNav": "Mobile",
+    "announcements": "Latest announcements",
+    "testimonials": "Partner testimonials, scrollable",
+    "prevTestimonial": "Previous testimonial",
+    "nextTestimonial": "Next testimonial",
+    "networkMap": "Abstract map showing Kodiaway sourcing regions across the Americas, Africa, Asia and Australia",
+    "hubMap": "Abstract map with a marker for the Rotterdam hub",
+    "globe": "Wireframe globe with Kodiaway field sites",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Kodiaway — home",
+    "linkedin": "Kodiaway on LinkedIn",
+    "instagram": "Kodiaway on Instagram",
+    "x": "Kodiaway on X",
+    "youtube": "Kodiaway on YouTube",
+    "changeLanguage": "Change language",
+    "languageMenu": "Choose a language"
+  },
+  "common": {
+    "getInTouch": "Get in touch",
+    "contact": "Contact",
+    "season": "Season 2026 · open for enrolment"
+  },
+  "nav": {
+    "items": [
+      {
+        "label": "For growers",
+        "children": [
+          { "label": "Programmes", "note": "Contracts, soil, and seasonal support" },
+          { "label": "How payments work", "note": "Settlement inside the harvest window" },
+          { "label": "Field evidence", "note": "One record per field, per season" }
+        ]
+      },
+      {
+        "label": "For buyers",
+        "children": [
+          { "label": "Sourcing programmes", "note": "Scope 3 with a paper trail" },
+          { "label": "Reporting pack", "note": "CSRD, SBTi and GHG Protocol lines" },
+          { "label": "Scale & regions", "note": "Nine regions, one ledger" }
+        ]
+      },
+      { "label": "For partners" },
+      { "label": "Our services" },
+      { "label": "About" },
+      { "label": "Field notes" }
+    ]
+  },
+  "ticker": {
+    "label": "Latest announcements",
+    "items": [
+      "Field note 01 — the 2026 impact ledger is live",
+      "Kodiaway joins the Open Soil Registry",
+      "Now sourcing across nine regions",
+      "$48m returned to growers since 2023"
+    ]
+  },
+  "hero": {
+    "sideNote": "Field ledger — season 2026",
+    "kicker": "Regenerative sourcing, measured at the field",
+    "titleLead": "Supply networks that",
+    "titleStrong": "give back to the land",
+    "sub": "Field-level evidence, verified outcomes and fair returns at origin — one accountable chain from soil to shelf.",
+    "growerCta": "I’m a grower",
+    "buyerCta": "I’m a buyer",
+    "scroll": "Scroll to explore",
+    "impactLink": "View 2026 impact"
+  },
+  "benefits": {
+    "blocks": [
+      {
+        "id": "growers",
+        "eyebrow": "Growers & land stewards",
+        "titleLead": "Advantages for",
+        "titleStrong": "Growers & Ranchers",
+        "intro": "We start every conversation with one question: does this leave the farm better off next season? If the answer is unclear, the programme does not ship.",
+        "items": [
+          {
+            "title": "Contract value, not guesswork",
+            "body": "Pricing that reflects the real cost of your transition and is reviewed with you each season."
+          },
+          {
+            "title": "Paid inside the season",
+            "body": "Settlement before the next planting window, with every deduction visible in the ledger."
+          },
+          {
+            "title": "An agronomist in your region",
+            "body": "Local support to sequence practices, sample soil and document what actually changed."
+          },
+          {
+            "title": "A path, not a leap",
+            "body": "Begin with one field or one practice. Expand only when the numbers make sense for you."
+          }
+        ],
+        "imageAlt": "Hands holding dark soil with young cover crop seedlings",
+        "cardLink": "Explore the grower programme",
+        "caption": "Regenerative in practice"
+      },
+      {
+        "id": "buyers",
+        "eyebrow": "Buyers & brands",
+        "titleLead": "Advantages for",
+        "titleStrong": "Buyers & Brands",
+        "intro": "Procurement teams do not need another dashboard. They need evidence that survives an audit and a number they can defend in the annual report.",
+        "items": [
+          {
+            "title": "Audit-ready by default",
+            "body": "Evidence packs mapped directly to CSRD, SBTi and GHG Protocol reporting lines."
+          },
+          {
+            "title": "On your calendar",
+            "body": "Milestones built around your procurement cycles and disclosure deadlines, not ours."
+          },
+          {
+            "title": "Progress you can see",
+            "body": "A live record of hectares, practices and verified outcomes behind every shipment."
+          },
+          {
+            "title": "Scale that ships",
+            "body": "2.1 million hectares under active management across nine sourcing regions."
+          }
+        ],
+        "imageAlt": "Aerial view of a patchwork of fields, hedgerows and a river",
+        "cardLink": "See the buyer playbook",
+        "caption": "Evidence downstream"
+      }
+    ]
+  },
+  "impact": {
+    "eyebrow": "Impact since 2023",
+    "title": "Kodiaway impact to date",
+    "note": "Verified by third parties · reviewed quarterly",
+    "stats": [
+      { "label": "Hectares under\nactive management" },
+      { "label": "Returned to growers\nand local partners" },
+      { "label": "tCO₂e sequestered\nor avoided" },
+      { "label": "Sourcing\nregions" }
+    ],
+    "foot": "Figures cover all active programmes as of September 2026 and exclude modelled or projected outcomes.",
+    "link": "Read the method"
+  },
+  "network": {
+    "eyebrow": "Global connections",
+    "coords": "51.92° N / 4.48° E — hub",
+    "titleLine1": "Nine regions.",
+    "titleLine2": "One accountable chain.",
+    "copy": "Kodiaway runs programmes through local partners — cooperatives, agronomists and first-mile aggregators — so the people closest to the soil hold the relationship and the record.",
+    "link": "Partner in your region",
+    "tableHead": ["Region", "Under management", "Since"],
+    "tableNote": "Figures are active hectares enrolled at the close of the 2025/26 season.",
+    "mapHead": "Coverage field",
+    "mapLive": "Live ledger",
+    "mapFoot": ["9 regions", "2.1m ha", "3 continents"],
+    "regions": {
+      "CA": { "name": "Canada", "hectares": "180k ha" },
+      "US": { "name": "United States", "hectares": "610k ha" },
+      "MX": { "name": "Mexico", "hectares": "140k ha" },
+      "BR": { "name": "Brazil", "hectares": "420k ha" },
+      "AR": { "name": "Argentina", "hectares": "265k ha" },
+      "KE": { "name": "Kenya", "hectares": "95k ha" },
+      "IN": { "name": "India", "hectares": "210k ha" },
+      "TH": { "name": "Thailand", "hectares": "110k ha" },
+      "AU": { "name": "Australia", "hectares": "70k ha" }
+    }
+  },
+  "globe": {
+    "stageLabel": "Field sites",
+    "readoutIdle": "Auto-rotating",
+    "readoutActive": "Located",
+    "hint": "Hover, focus or tap a site to locate it on the globe.",
+    "sites": "6 sites",
+    "hectares": "under management",
+    "since": "Since",
+    "reset": "Resume rotation",
+    "failed": "The interactive globe needs WebGL. The site cards below still list every location.",
+    "hemispheres": { "north": "N", "south": "S", "east": "E", "west": "W" },
+    "cities": [
+      {
+        "slug": "rotterdam",
+        "city": "Rotterdam",
+        "country": "Netherlands",
+        "role": "Global hub",
+        "focus": "Programme design, buyer reporting and settlement.",
+        "hectares": "HQ",
+        "since": "2023"
+      },
+      {
+        "slug": "nairobi",
+        "city": "Nairobi",
+        "country": "Kenya",
+        "role": "East Africa",
+        "focus": "Smallholder aggregation and local agronomy support.",
+        "hectares": "95k ha",
+        "since": "2025"
+      },
+      {
+        "slug": "sao-paulo",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "role": "South America",
+        "focus": "Large-scale regenerative row crop and pasture transitions.",
+        "hectares": "420k ha",
+        "since": "2023"
+      },
+      {
+        "slug": "winnipeg",
+        "city": "Winnipeg",
+        "country": "Canada",
+        "role": "North America",
+        "focus": "Cover-crop adoption across prairie grain operations.",
+        "hectares": "180k ha",
+        "since": "2023"
+      },
+      {
+        "slug": "hyderabad",
+        "city": "Hyderabad",
+        "country": "India",
+        "role": "South Asia",
+        "focus": "Cotton and rice systems with cooperative-led records.",
+        "hectares": "210k ha",
+        "since": "2024"
+      },
+      {
+        "slug": "melbourne",
+        "city": "Melbourne",
+        "country": "Australia",
+        "role": "Oceania",
+        "focus": "Grazing land and soil carbon baselines.",
+        "hectares": "70k ha",
+        "since": "2025"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Our services",
+    "titleLine1": "The unglamorous",
+    "titleLine2": "middle of the work.",
+    "copy": "Anyone can publish a target. We handle the part between the pledge and the payment: design, measurement, contracts and the paperwork that makes it real.",
+    "link": "See how a programme runs",
+    "items": [
+      {
+        "title": "Programme design",
+        "body": "Practice menus, additionality logic and payment bands built around your region’s agronomy — not a template imported from elsewhere."
+      },
+      {
+        "title": "Field data & MRV",
+        "body": "Soil sampling, satellite checks and a chain-of-custody record that holds up when a third party asks how a number was produced."
+      },
+      {
+        "title": "Contracting & payments",
+        "body": "Multi-year grower agreements, local currency settlement and a payment rail that reaches cooperatives and their members."
+      },
+      {
+        "title": "Reporting & assurance",
+        "body": "Buyer-ready evidence mapped to CSRD, SBTi and GHG Protocol, with a clear line between measured, modelled and unknown."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Valued partners",
+    "titleLine1": "Notes from the people",
+    "titleLine2": "doing the work.",
+    "hint": "Drag or scroll to read more",
+    "items": [
+      {
+        "quote": "We stopped guessing what our transition was worth. Kodiaway put a real number on the table and paid it before we planted again.",
+        "name": "Marta Oliveira",
+        "role": "Third-generation grower",
+        "org": "Vale Verde Farms",
+        "initials": "MO"
+      },
+      {
+        "quote": "The evidence pack is the first one our auditors accepted without a follow-up round. That alone changed how our board talks about scope 3.",
+        "name": "Daniel Achebe",
+        "role": "Head of sustainable sourcing",
+        "org": "Northline Foods",
+        "initials": "DA"
+      },
+      {
+        "quote": "Our co-op members are conservative about new schemes. Kodiaway began with one field, then a second. Two seasons later, most of the membership is in.",
+        "name": "Ruth Kamau",
+        "role": "Programme director",
+        "org": "Highland Growers Co-op",
+        "initials": "RK"
+      },
+      {
+        "quote": "What convinced us was the honesty about what could not be measured yet. We would rather have a smaller true number than a large invented one.",
+        "name": "Tobias Lindqvist",
+        "role": "Sustainability lead",
+        "org": "Fieldmark Partners",
+        "initials": "TL"
+      }
+    ]
+  },
+  "news": {
+    "eyebrow": "Field notes",
+    "titleLine1": "Thinking out loud about",
+    "titleLine2": "the work of transition.",
+    "all": "All notes",
+    "read": "Read note",
+    "items": [
+      {
+        "category": "Field notes",
+        "date": "12 November 2026",
+        "title": "What a soil sample can and cannot tell you",
+        "excerpt": "A practical guide to reading the first three seasons of soil carbon data without over-claiming.",
+        "alt": "Soil sampling in a field at sunrise"
+      },
+      {
+        "category": "Method",
+        "date": "28 October 2026",
+        "title": "Building a baseline that survives scrutiny",
+        "excerpt": "Why we publish our counterfactual assumptions, and how growers can challenge them.",
+        "alt": "Rows of young crops with measurement stakes"
+      },
+      {
+        "category": "Programmes",
+        "date": "09 October 2026",
+        "title": "Nine regions, one standard of evidence",
+        "excerpt": "How a programme designed in Mato Grosso was adapted — not copied — for the Rift Valley.",
+        "alt": "Aerial river delta through farmland"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Season 2026 · enrolment open",
+    "titleLead": "Start with",
+    "titleEm": "one field.",
+    "sub": "No pilots that never end. We map one field, price the practice change and show you the ledger before you commit to anything.",
+    "primary": "Talk to Kodiaway",
+    "secondary": "Read the method",
+    "ledgerHead": "First 40 days",
+    "ledgerTag": "No commitment",
+    "steps": [
+      { "title": "Field mapped", "note": "Boundaries, rotation history, soil zones", "when": "Day 0–5" },
+      { "title": "Baseline priced", "note": "Practice cost, expected outcome, payment band", "when": "Day 6–20" },
+      { "title": "Contract signed", "note": "Multi-year terms, local currency, first payment date", "when": "Day 21–40" }
+    ],
+    "ledgerFoot": "Typical path from first call to a signed field. Growers are never charged for mapping or baseline work."
+  },
+  "footer": {
+    "newsletterTitle": "Field notes,",
+    "newsletterTitleEm": "once a month.",
+    "newsletterCopy": "Soil, sourcing and the economics of transition — written by the people walking the fields.",
+    "newsletterLabel": "Newsletter",
+    "hubTitle": "Where you can find us",
+    "hubLive": "CET 09:00–18:00",
+    "hubCity": "Rotterdam",
+    "hubRole": "Headquarters",
+    "address": ["Westblaak 92", "3012 KM Rotterdam", "The Netherlands"],
+    "statement": "A quieter way to build a supply chain that gives back more than it takes.",
+    "columns": [
+      {
+        "id": "growers",
+        "title": "Growers",
+        "links": ["Programmes", "Payments", "Field support", "Grower terms"]
+      },
+      {
+        "id": "buyers",
+        "title": "Buyers",
+        "links": ["Sourcing", "Reporting pack", "Regions", "Contact sales"]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "links": ["About", "Field notes", "Careers", "Press"]
+      }
+    ],
+    "legal": "© 2026 Kodiaway B.V. — a fictional brand built as a frontend study.",
+    "legalLinks": ["Privacy", "Terms", "Cookies", "Method", "Grievance"],
+    "toTop": "Back to top",
+    "credit": "Rotterdam · Nairobi · São Paulo",
+    "design": "Design system v1.0"
+  },
+  "newsletter": {
+    "emailLabel": "Your email",
+    "placeholder": "Your email*",
+    "subscribe": "Subscribe",
+    "consent": "I agree to receive occasional field notes from Kodiaway.*",
+    "note": "One email a month. Unsubscribe in a click. We never share your address.",
+    "errorEmail": "Please enter a valid email address.",
+    "errorConsent": "Please confirm you would like to receive the notes.",
+    "successTitle": "You’re on the list.",
+    "successBody": "The next field note lands early next month."
+  },
+  "locale": {
+    "menuTitle": "Language",
+    "current": "Current language"
+  }
+}
